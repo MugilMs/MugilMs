@@ -59,7 +59,7 @@
 
 </p>
 
-💡 **I contribute to BrainLeap — an AI-driven cognitive enhancement platform.**
+💡 ** contribute  — an AI-driven cognitive enhancement platform.**
 
 - 📱 Flutter UI & features
 - 🔌 Node.js API integrations
